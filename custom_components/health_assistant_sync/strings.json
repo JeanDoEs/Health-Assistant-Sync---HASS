@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Health Assistant Sync",
+        "description": "Adds a health data endpoint to Home Assistant.\n\n**Endpoint:** `POST /api/health_assistant_sync/ingest`\n\n**Auth:** use a Long-Lived Access Token generated in your HA profile (`Authorization: Bearer <token>`).\n\n**Body structure:**\n```json\n{\n  \"body\": {\n    \"user\": \"yourname\",\n    \"metrics\": [ ... ]\n  }\n}\n```\n\nClick Submit to enable the endpoint."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Only one Health Assistant Sync instance is supported."
+    },
+    "create_entry": {
+      "default": "Health Assistant Sync is ready. POST health data to /api/health_assistant_sync/ingest"
+    }
+  }
+}
